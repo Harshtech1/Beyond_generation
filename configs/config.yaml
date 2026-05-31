@@ -1,0 +1,20 @@
+# ==========================================
+# BEYOND GENERATION: SYSTEM CONFIGURATION
+# ==========================================
+
+training:
+  batch_size: 32
+  learning_rate: 0.00001 # 1e-5 as specified in CVPR paper
+  num_epochs: 5
+  max_train_steps: 99999 # Allows full epoch runs
+
+model:
+  num_noise_classes: 6   # Number of noise timestep categories to classify
+  gmm_components: 6      # Clusters for the Gaussian Mixture Model
+  
+  # Multi-task loss balancing weights
+  lambda_classification: 1.0
+  lambda_regression: 0.5
+  
+  # This is our blur-fix! Keeps noise low so images stay sharp
+  max_pretext_timestep_index: 5

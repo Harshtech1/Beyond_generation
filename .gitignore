@@ -1,0 +1,45 @@
+# User-specified exclusions for Beyond Generation
+data/
+lightning_logs/
+*.ckpt
+*.pth
+*.zip
+__pycache__/
+
+# Recursive and depth safety matches
+**/data/
+**/lightning_logs/
+**/*.ckpt
+**/*.pth
+**/*.zip
+**/__pycache__/
+imagenette2-320/
+**/imagenette2-320/
+
+# Python build and distribution
+*.py[cod]
+*$py.class
+*.so
+.ipynb_checkpoints
+.pytest_cache/
+.tox/
+.coverage
+.cache
+*.log
+
+# Environments
+.venv
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Agent files
+.agent/
